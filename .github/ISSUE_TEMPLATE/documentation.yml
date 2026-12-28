@@ -1,0 +1,17 @@
+name: Documentation improvement
+description: Report missing or incorrect documentation.
+title: "[DOCS] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: location
+    attributes:
+      label: Document or section
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: Suggested improvement
+    validations:
+      required: true

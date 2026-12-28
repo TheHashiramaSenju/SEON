@@ -1,0 +1,16 @@
+# Illustrative direct-PBS workload definition; not a site-ready job submission.
+id: generic-analysis
+name: Generic analysis task
+version: "0.1.0"
+
+execution:
+  mode: direct_pbs
+  script: jobs/analysis.pbs
+  resource_profile: REPLACE_ME  # must resolve to an administrator-approved profile
+  working_directory: REPLACE_ME
+
+inputs: []
+outputs: []
+
+# Commands and paths must be represented as structured, validated data.
+# Do not accept arbitrary model-generated resource limits or privileged commands.

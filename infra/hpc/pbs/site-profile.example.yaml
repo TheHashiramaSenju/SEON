@@ -1,0 +1,23 @@
+# Site-specific PBS profile template. Replace placeholders after administrator review.
+scheduler:
+  type: pbs
+  implementation: REPLACE_ME
+  submit_host: REPLACE_ME
+  commands:
+    submit: qsub
+    status: qstat
+    delete: qdel
+
+submission:
+  default_queue: REPLACE_ME
+  resource_syntax_profile: REPLACE_ME
+  allowed_resource_profiles: []
+
+identity:
+  mapping: REPLACE_ME
+  credential_provider: REPLACE_ME
+
+filesystem:
+  project_root: REPLACE_ME
+  reference_root: REPLACE_ME
+  scratch_root: REPLACE_ME

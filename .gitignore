@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Runtime/user data (never commit)
+.local/
+runtime/
+data/
+uploads/
+workspaces/
+artifacts/
+logs/
+backups/
+postgres-data/
+
+# Model data and caches
+models/
+weights/
+checkpoints/
+.huggingface/
+.cache/huggingface/
+*.safetensors
+*.gguf
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak

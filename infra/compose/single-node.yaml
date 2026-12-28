@@ -1,0 +1,12 @@
+# Deployment design placeholder.
+# Do not use as a production deployment until image builds, secrets, TLS,
+# persistent volumes, health checks, resource limits, network rules and backup
+# procedures have been reviewed and tested.
+#
+# The intended deployment contains:
+# - reverse proxy / TLS termination
+# - SEON central API server
+# - PostgreSQL with persistent storage
+# - optional local worker coordinator
+#
+# The TUI runs on user machines. Model inference and HPC execution may be remote.

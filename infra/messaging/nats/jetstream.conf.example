@@ -1,0 +1,8 @@
+# Illustrative NATS server configuration. Review and adapt before deployment.
+# Protect the monitoring/management endpoints and configure TLS/authentication
+# according to the institution's network and security requirements.
+port: 4222
+
+jetstream {
+  store_dir: "/var/lib/nats/jetstream"
+}

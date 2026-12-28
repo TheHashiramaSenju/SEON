@@ -1,0 +1,6 @@
+# Example only. Replace the hostname and configure institute-approved DNS/TLS.
+# Do not expose the backend directly to untrusted networks.
+seon.example.org {
+    encode zstd gzip
+    reverse_proxy 127.0.0.1:8000
+}

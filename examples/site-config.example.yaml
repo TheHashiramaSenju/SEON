@@ -1,0 +1,33 @@
+# Example only. Replace every REPLACE_ME value with administrator-approved
+# settings for the target institution. Do not put passwords or private keys here.
+site:
+  id: REPLACE_ME
+  name: REPLACE_ME
+
+connection:
+  method: ssh
+  submission_host: REPLACE_ME
+  identity_source: REPLACE_ME  # e.g. institution-approved user identity mapping
+
+scheduler:
+  type: pbs
+  implementation: REPLACE_ME  # e.g. site-confirmed PBS implementation/version
+  default_queue: REPLACE_ME
+  submission_command: qsub
+  status_command: qstat
+
+paths:
+  project_root: REPLACE_ME
+  reference_root: REPLACE_ME
+  scratch_root: REPLACE_ME
+
+software:
+  environment: modules
+  module_commands: REPLACE_ME
+  workflow_engines: []
+
+resources:
+  profiles: REPLACE_ME  # define administrator-approved CPU/memory/walltime/GPU profiles
+
+services:
+  model_endpoint: REPLACE_ME  # may be an existing institution-provisioned endpoint

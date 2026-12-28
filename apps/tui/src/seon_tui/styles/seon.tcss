@@ -1,0 +1,9 @@
+/* SEON TUI theme scaffold. Keep the interface compact and keyboard-first. */
+Screen {
+    layout: vertical;
+}
+
+#welcome {
+    margin: 1 2;
+    padding: 1 2;
+}

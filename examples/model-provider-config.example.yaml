@@ -1,0 +1,10 @@
+# Example only. Do not put credentials in committed configuration.
+providers:
+  - id: local-vllm-example
+    adapter: vllm-compatible
+    endpoint: http://127.0.0.1:8000
+    model: replace-with-approved-model-id
+    enabled: false
+    capabilities:
+      streaming: true
+      tool_calling: false  # Enable only after model-specific validation.

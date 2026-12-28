@@ -1,0 +1,21 @@
+# Development-only PostgreSQL service. Bind to localhost; do not expose publicly.
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: seon
+      POSTGRES_USER: seon
+      POSTGRES_PASSWORD: \${SEON_POSTGRES_PASSWORD:?Set SEON_POSTGRES_PASSWORD in your untracked environment}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - seon-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U seon -d seon"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  seon-postgres-data:

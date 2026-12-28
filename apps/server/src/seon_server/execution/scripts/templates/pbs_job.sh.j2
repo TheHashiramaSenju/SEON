@@ -1,0 +1,10 @@
+{# TEMPLATE ONLY. The PBS directives must be adapted to the site's PBS dialect. #}
+{# Render from a validated execution specification; never execute this file raw. #}
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+# PBS directives are inserted by the site-specific template/profile layer.
+
+cd {{ working_directory_shell_quoted }}
+
+{{ validated_command_block }}

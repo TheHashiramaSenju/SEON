@@ -1,0 +1,21 @@
+# Example systemd unit. Review paths, account, sandbox and hardening before use.
+[Unit]
+Description=SEON execution worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=seon-worker
+Group=seon-worker
+WorkingDirectory=/opt/seon/worker
+ExecStart=/opt/seon/venv/bin/python -m seon_worker.main
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

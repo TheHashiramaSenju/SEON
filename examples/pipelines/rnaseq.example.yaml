@@ -1,0 +1,27 @@
+# Illustrative pipeline registration; not a ready-to-run RNA-seq pipeline.
+id: rnaseq-basic
+name: Basic RNA-seq analysis
+version: "0.1.0"
+
+workflow:
+  engine: REPLACE_ME  # e.g. nextflow only if already provisioned and approved
+  entrypoint: REPLACE_ME
+  profile: REPLACE_ME  # site-specific workflow/PBS profile
+
+inputs:
+  - name: fastq_directory
+    type: directory
+    required: true
+  - name: reference_genome
+    type: registered_reference
+    required: true
+
+outputs:
+  - name: results
+    path: results/
+
+execution:
+  resource_profile: REPLACE_ME
+  parallelism: REPLACE_ME
+
+# Record exact pipeline, software and reference-data versions for provenance.
